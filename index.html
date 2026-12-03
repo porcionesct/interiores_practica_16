@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 16. Automático de escalera (minutero). Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 16. Automático de escalera (minutero). Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 16 (Minutero)</a></li>
+            <li><a href="rubrica_16.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_16.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_16.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>16.- Alumbrado temporizado de dos lámparas desde dos pulsadores mediante automático de escalera (minutero)</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En la escalera o el rellano de un edificio se desea que <strong>dos lámparas (L1 y L2)</strong> se enciendan al accionar cualquiera de los <strong>pulsadores</strong> (P1 y P2) y se <strong>apaguen solas</strong> transcurrido un tiempo regulable. Para ello se instala un <strong>automático de escalera o minutero</strong> modular en la caja de distribución (modelo del plano: Theben ELPA 8, regulable de 1 a 15 min).
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, montar el minutero en el carril DIN, cablear pulsadores y lámparas según el esquema en <strong>posición 3</strong>, ajustar el tiempo, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación:</strong> El circuito se alimenta a 230 V / 50 Hz. El minutero recibe <strong>fase en L</strong> y <strong>neutro en N</strong>.</p>
+            <p><strong>2.2.- Circuito de mando:</strong> Los pulsadores <strong>P1 y P2</strong> se conectan <strong>en paralelo</strong> entre el borne <strong>4</strong> (entrada de pulsadores) y el <strong>neutro</strong>, tal como indica el esquema eléctrico en posición 3.</p>
+            <p><strong>2.3.- Circuito de potencia:</strong> El borne <strong>3</strong> (salida del contacto interno) alimenta las lámparas <strong>L1 y L2 en paralelo</strong>, que vuelven al neutro.</p>
+            <p><strong>2.4.- Funcionamiento:</strong> Una pulsación en P1 o P2 cierra el contacto L-3 y enciende las lámparas. El minutero cuenta el tiempo ajustado y abre el contacto: las lámparas se apagan solas. Una nueva pulsación durante el encendido <strong>reinicia</strong> la temporización.</p>
+            <p><strong>2.5.- Ajuste:</strong> El tiempo se regula con el potenciómetro frontal (1–15 min). Para la prueba en el taller se ajusta al <strong>mínimo</strong>.</p>
+            <div class="aviso">Consulta siempre la hoja técnica del minutero: la asignación de bornes y la conexión de los pulsadores (a neutro o a fase, a 3 o a 4 hilos) dependen del modelo y de la posición del selector. Esta práctica sigue el esquema del plano (posición 3).</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de distribución con carril DIN y automático de escalera (minutero) de 230 V, 16 A.</li>
+                <li>1 caja doble de mecanismos con dos pulsadores (P1 y P2).</li>
+                <li>2 cajas de registro con portalámparas y lámparas (L1 y L2).</li>
+                <li>Tubo de PVC de 16 mm, grapas y curvas.</li>
+                <li>Conductores H07V-K de 1,5 mm² en colores normalizados (marrón/negro/gris fase y retornos; azul neutro; verde-amarillo protección).</li>
+                <li>Herramientas aisladas, pelacables, destornillador plano para bornes DIN, polímetro, cronómetro.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>El automático de escalera es obligado en las zonas comunes de los edificios de viviendas (escaleras, rellanos, garajes, trasteros), donde el alumbrado no debe quedar encendido de forma indefinida. Su uso supone un importante <strong>ahorro energético</strong>. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>La diferencia entre un aparato <strong>biestable</strong> (telerruptor, Práctica 15) y uno <strong>temporizado</strong> (minutero).</li>
+                <li>La identificación de los bornes L, N, 3 y 4 y el significado del esquema en posición 3.</li>
+                <li>El ajuste del tiempo y la comprobación del redisparo.</li>
+                <li>La verificación con el polímetro y la medida del tiempo de encendido con un cronómetro.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>6–8 horas (teoría + montaje + verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, cajas con carril DIN, minuteros y polímetros.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, ajustar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada del minutero: bornes, potenciómetro de tiempo y lectura de la hoja técnica.</li>
+                <li>Trabajo manipulativo (carril DIN, canalización, cableado de mando y potencia).</li>
+                <li>Simulación interactiva de la temporización y del redisparo.</li>
+                <li>Comparación con el telerruptor (Práctica 15).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (60 min)</td><td>Automático de escalera: funcionamiento, bornes, conexión a 3 y 4 hilos. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (60 min)</td><td>Caja de distribución, caja doble de pulsadores, cajas de las lámparas; tubos y curvas.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (90 min)</td><td>Montaje del minutero en carril DIN y cableado <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Resistencia entre el borne 4 y N con P1 y P2 en reposo y pulsados; continuidad de las lámparas entre 3 y N.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Prueba y medidas</strong> (60 min)</td><td>Revisión del docente, puesta en tensión autorizada, prueba desde ambos pulsadores, medida del tiempo de encendido, tensión e intensidad.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Comparativa telerruptor / minutero y análisis de averías.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje con dos pulsadores y prueba de funcionamiento.</li>
+                        <li>Nivel Avanzado: Medir el tiempo real de encendido para tres posiciones del potenciómetro y compararlo con el valor ajustado.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿qué ocurre si se pulsa de nuevo con las lámparas encendidas? ¿En qué se diferencia del telerruptor?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de distribución con carril DIN, automático de escalera 230 V, caja doble, dos pulsadores, dos puntos de luz, tubo PVC, conductores H07V-K 1,5 mm², polímetro, cronómetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del minutero, REBT, ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Aunque las lámparas estén apagadas, el minutero mantiene <strong>tensión en sus bornes L y 3</strong> y en el circuito de pulsadores: no manipular sin cortar la alimentación.</li>
+                <li>No conectar nunca un pulsador entre fase y neutro directamente: provocaría un cortocircuito.</li>
+                <li>Las medidas de tensión e intensidad se realizan con autorización y supervisión del docente.</li>
+                <li>Normativa: REBT, ITC-BT-19 (colores), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando el encendido desde P1 y P2, el apagado automático y el redisparo.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong> (verificación, medidas eléctricas y tiempos).</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Añadir un <strong>tercer pulsador</strong> en paralelo y dibujar el esquema resultante.</li>
+                <li>Investigar en la hoja técnica la diferencia entre la conexión a <strong>3 hilos</strong> y a <strong>4 hilos</strong> y dibujar ambos esquemas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>

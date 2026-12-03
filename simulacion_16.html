@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 16. Automático de escalera (minutero). Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 16. Automático de escalera (minutero). Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 16 (Minutero)</a></li>
+            <li><a href="rubrica_16.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_16.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_16.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>16.- Automático de escalera: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Prueba interactiva</h3>
+            <p>Ajusta el tiempo y pulsa P1 o P2: las lámparas se encienden y se apagan solas al terminar la cuenta atrás. Pulsa de nuevo durante el encendido para comprobar el <strong>redisparo</strong>. En la simulación, <strong>cada minuto ajustado dura 1 segundo</strong>. No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <svg viewBox="0 0 440 220" role="img" aria-label="Modelo interactivo de automático de escalera">
+                    <path d="M20 190 H425" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+                    <text x="6" y="194" fill="#fbbf24" font-size="11" font-weight="bold">L</text>
+                    <path d="M20 208 H425" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>
+                    <text x="6" y="212" fill="#7dd3fc" font-size="11" font-weight="bold">N</text>
+                    <rect x="40" y="30" width="120" height="110" rx="6" fill="#334e68" stroke="#c4b5fd" stroke-width="2"/>
+                    <text x="100" y="50" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">MINUTERO</text>
+                    <text id="tcount" x="100" y="85" text-anchor="middle" fill="#fde047" font-size="22" font-weight="700">--</text>
+                    <path id="cto" d="M70 120 L100 106" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="70" cy="120" r="3" fill="#fbbf24"/><circle cx="100" cy="120" r="3" fill="#e2e8f0"/>
+                    <text x="62" y="134" fill="#e2e8f0" font-size="9">L</text><text x="104" y="134" fill="#e2e8f0" font-size="9">3</text>
+                    <path d="M70 120 V190" stroke="#fbbf24" stroke-width="3"/>
+                    <path id="w3" d="M100 120 V160 H360 V110 M300 160 V110" stroke="#c4b5fd" stroke-width="3" fill="none"/>
+                    <circle id="l1" cx="300" cy="95" r="16" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <circle id="l2" cx="360" cy="95" r="16" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="300" y="100" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="700">L1</text>
+                    <text x="360" y="100" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="700">L2</text>
+                    <path d="M300 79 V60 H400 V208 M360 79 V60" stroke="#7dd3fc" stroke-width="3" fill="none"/>
+                    <path id="w4" d="M140 120 V140 H190 M190 140 V55 H215 M190 140 V100 H215 M190 140 V140" stroke="#c4b5fd" stroke-width="3" fill="none"/>
+                    <text x="148" y="134" fill="#e2e8f0" font-size="9">4</text>
+                    <path id="q1" d="M215 55 L240 43" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+                    <path id="q2" d="M215 100 L240 88" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+                    <text x="228" y="40" fill="#e2e8f0" font-size="10">P1</text><text x="228" y="85" fill="#e2e8f0" font-size="10">P2</text>
+                    <path d="M245 55 H262 V208 M245 100 H262" stroke="#7dd3fc" stroke-width="3" fill="none"/>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <label style="color:#e2e8f0">Tiempo ajustado: <input type="range" id="tset" min="1" max="15" value="5"> <span id="tval">5 min</span></label><br>
+                <button id="bP1">Pulsar P1</button>
+                <button id="bP2">Pulsar P2</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Ajusta el tiempo al mínimo, pulsa P1 y mide con el cronómetro el tiempo hasta el apagado.</li>
+                <li>Repite desde P2.</li>
+                <li>Durante el encendido, pulsa de nuevo y comprueba que la temporización se reinicia.</li>
+                <li>Anota los resultados en la hoja de registro.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>No se encienden las lámparas al pulsar</td><td>Falta fase en L o neutro en N, pulsadores no llegan al borne 4, o falta el neutro en los pulsadores.</td></tr>
+                    <tr><td>Funciona desde P1 pero no desde P2</td><td>Falta el puente entre P1 y P2 o retorno de P2 desconectado.</td></tr>
+                    <tr><td>El minutero hace clic pero las lámparas no encienden</td><td>Borne 3 sin conectar o falta el neutro en las lámparas.</td></tr>
+                    <tr><td>Las lámparas no se apagan nunca</td><td>Pulsador enclavado, selector en luz permanente o lámparas conectadas a L en vez de a 3.</td></tr>
+                    <tr><td>Se apagan antes de lo esperado</td><td>Potenciómetro de tiempo ajustado al mínimo.</td></tr>
+                    <tr><td>Salta la protección al pulsar</td><td>Pulsadores conectados entre fase y neutro sin pasar por el borne 4 (cortocircuito).</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del minutero (bornes y regulación de tiempo).</li>
+                <li>Canalización y conductores de cada tramo.</li>
+                <li>Cableado de pulsadores y lámparas.</li>
+                <li>Verificación con el polímetro sin tensión.</li>
+                <li>Prueba autorizada desde P1 y P2, apagado automático, redisparo y medidas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var rest = 0, timer = null, pres = {q1:false, q2:false};
+var Y = '#fbbf24', V = '#c4b5fd', B = '#7dd3fc';
+function set(id, a, v){ document.getElementById(id).setAttribute(a, v); }
+function draw(){
+  var on = rest > 0, mando = pres.q1 || pres.q2;
+  set('q1', 'd', pres.q1 ? 'M215 55 L245 55' : 'M215 55 L240 43');
+  set('q2', 'd', pres.q2 ? 'M215 100 L245 100' : 'M215 100 L240 88');
+  ['q1','q2','w4'].forEach(function(id){ set(id, 'stroke', mando ? B : V); });
+  set('cto', 'd', on ? 'M70 120 L100 120' : 'M70 120 L100 106');
+  set('w3', 'stroke', on ? Y : V);
+  ['l1','l2'].forEach(function(id){ set(id, 'fill', on ? '#fde047' : '#334e68'); });
+  document.getElementById('tcount').textContent = on ? rest + ' s' : '--';
+  document.getElementById('simstate').textContent = on ? 'L1 Y L2 ENCENDIDAS' : 'L1 Y L2 APAGADAS';
+  document.getElementById('simdet').textContent = on ? 'Contacto L-3 cerrado. Quedan ' + rest + ' s (simulados) para el apagado.' : 'Contacto L-3 abierto. Pulsa P1 o P2 para encender.';
+}
+function tick(){ rest--; if (rest <= 0) { rest = 0; clearInterval(timer); timer = null; } draw(); }
+function pulsar(k){
+  if (pres[k]) return;
+  pres[k] = true;
+  rest = parseInt(document.getElementById('tset').value, 10);
+  if (!timer) timer = setInterval(tick, 1000);
+  draw();
+  setTimeout(function(){ pres[k] = false; draw(); }, 400);
+}
+document.getElementById('tset').addEventListener('input', function(){ document.getElementById('tval').textContent = this.value + ' min'; });
+document.getElementById('bP1').addEventListener('click', function(){ pulsar('q1'); });
+document.getElementById('bP2').addEventListener('click', function(){ pulsar('q2'); });
+draw();
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
